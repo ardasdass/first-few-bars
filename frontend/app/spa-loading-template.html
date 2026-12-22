@@ -1,0 +1,34 @@
+<div class="boot" aria-label="First Few Bars">
+    <span>first few bars</span>
+</div>
+<style>
+    html,
+    body {
+        margin: 0;
+        background: #0b0a0c;
+    }
+
+    .boot {
+        position: fixed;
+        inset: 0;
+        display: grid;
+        place-items: center;
+        background: radial-gradient(120% 70% at 50% -10%, rgba(255, 77, 58, 0.22), transparent 60%), #0b0a0c;
+    }
+
+    .boot span {
+        font: 800 34px/1 "Syne", system-ui, sans-serif;
+        letter-spacing: -0.03em;
+        color: #f5f1ec;
+        animation: boot-pulse 1.1s ease-in-out infinite alternate;
+    }
+
+    @keyframes boot-pulse {
+        from { opacity: 0.3; }
+        to { opacity: 0.9; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+        .boot span { animation: none; opacity: 0.8; }
+    }
+</style>

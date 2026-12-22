@@ -1,0 +1,148 @@
+{
+    "meta": {
+        "description": "Guess songs from their first few seconds. Pick an artist or play with your own playlist, with no daily limit."
+    },
+    "common": {
+        "close": "Close",
+        "songs": "{n} song | {n} songs",
+        "cancel": "Cancel"
+    },
+    "app": {
+        "loading": "Loading songs…",
+        "serverError": "Can't reach the server. Is the backend running?",
+        "retry": "Try again",
+        "sourcePlaylist": "Audio comes from recordings on YouTube, the list comes from you.",
+        "sourceCatalog": "Audio comes from official album recordings on YouTube, the list from the Deezer catalogue.",
+        "songCount": "{n} song, duplicates removed. | {n} songs, duplicates removed."
+    },
+    "header": {
+        "language": "Language",
+        "help": "How to play",
+        "collection": "Collection",
+        "stats": "Statistics",
+        "settings": "Settings"
+    },
+    "nav": {
+        "artist": "Artist",
+        "artists": "← Artists",
+        "playlist": "Play your own playlist →"
+    },
+    "playlist": {
+        "name": "My playlist",
+        "title": "Play your own playlist",
+        "intro": "Paste your Spotify songs here and the game will use them. You don't need an account.",
+        "stepOpen": "Open a playlist or Liked Songs in the Spotify desktop app.",
+        "stepCopy": "Click a song, press {all} to select them all, then {copy} to copy.",
+        "stepPaste": "Paste them below. A link to a public playlist also works, but only its first 100 songs are added.",
+        "field": "Spotify song links",
+        "found": "Found {n} song link. Up to 1000 songs are added. | Found {n} song links. Up to 1000 songs are added.",
+        "linkFound": "Found a playlist link. Its first 100 songs will be added.",
+        "invalid": "There are no Spotify song or playlist links here.",
+        "failed": "The playlist couldn't be added. Is it public, and is the server running?",
+        "submit": "Add playlist",
+        "adding": "Adding…",
+        "change": "Change playlist",
+        "privacy": "Your list is kept in this browser. Only the song links are sent to the server.",
+        "pending": "Preparing {n} more song. It joins the game when ready. | Preparing {n} more songs. They join the game as they become ready.",
+        "missing": "No audio was found for {n} song. | No audio was found for {n} songs.",
+        "preparing": "Preparing your first songs, hang on…"
+    },
+    "progress": {
+        "label": "Progress",
+        "known": "Songs you know",
+        "fullPool": "Pool of {n} song | Pool of {n} songs",
+        "pool": "Pool: {n} song | Pool: {n} songs",
+        "streak": "Streak {streak} · Best {best}"
+    },
+    "player": {
+        "loading": "Loading song…",
+        "error": "This song couldn't be loaded.",
+        "lastTry": "Last try: first {n} second | Last try: first {n} seconds",
+        "listen": "Listen to the first second | Listen to the first {n} seconds",
+        "play": "Play",
+        "stop": "Stop",
+        "sourceError": "Can't reach the audio source.",
+        "another": "Try another song",
+        "preview": "This song couldn't be played on YouTube. You're hearing the Deezer preview, which may not start at the beginning."
+    },
+    "guess": {
+        "placeholder": "Type a song title…",
+        "placeholderPlaylist": "Type a song or artist…",
+        "search": "Search songs",
+        "clear": "Clear search",
+        "empty": "No matching songs",
+        "used": "tried",
+        "skip": "Skip",
+        "seconds": "(+{n}s)",
+        "giveUp": "Give up",
+        "submit": "Guess",
+        "list": "Guesses",
+        "skipped": "Skipped"
+    },
+    "hint": {
+        "album": "Same album",
+        "artist": "Same artist"
+    },
+    "result": {
+        "lost": "Not this time",
+        "first": "Got it in the first second!",
+        "won": "Got it on try {count}, in {seconds} seconds",
+        "cover": "{album} cover",
+        "pause": "Pause",
+        "play": "Play song",
+        "share": "Share",
+        "next": "Next song"
+    },
+    "song": {
+        "bsides": "B-sides & singles",
+        "bside": "{album} (B-sides)",
+        "ep": "{album} EP",
+        "single": "Single",
+        "singleBside": "B-side of {album}"
+    },
+    "toast": {
+        "alreadyTried": "You already tried this song",
+        "playRejected": "Couldn't start the audio, try again",
+        "noClipboard": "Clipboard isn't available",
+        "copied": "Result copied to clipboard",
+        "copyFailed": "Couldn't copy",
+        "needAlbum": "Keep at least one album selected",
+        "needArtist": "Keep at least one artist selected",
+        "reset": "Progress reset"
+    },
+    "collection": {
+        "summary": "You've guessed {known} of {total} songs. Every song you get right turns green here."
+    },
+    "stats": {
+        "played": "Played",
+        "won": "Win rate",
+        "streak": "Streak",
+        "best": "Best streak",
+        "distribution": "Guess distribution"
+    },
+    "settings": {
+        "whichAlbums": "Which albums should songs come from?",
+        "whichArtists": "Which artists should songs come from?",
+        "selectAll": "Select all",
+        "studioOnly": "Studio albums only",
+        "skipKnown": "Don't ask songs I already know",
+        "volume": "Volume",
+        "reset": "Reset progress",
+        "resetConfirm": "Are you sure? Press again"
+    },
+    "help": {
+        "intro": "Listen to the intro of a hidden {artist} song and guess its title. The fewer seconds you need, the better.",
+        "introPlaylist": "Listen to the intro of a hidden song {playlist} and guess its title. The fewer seconds you need, the better.",
+        "playlist": "from your own playlist",
+        "steps": "You start with {second}. Every wrong guess or {skip} unlocks a longer intro: 1, 2, 4, 7, 11, 16 seconds.",
+        "second": "1 second",
+        "search": "Songs are listed as you type in the search box. Pick one and press {submit}.",
+        "hintAlbum": "If a wrong guess is from the right album, you'll see a {album} hint.",
+        "hintArtist": "If a wrong guess is from the right album you'll see a {album} hint, or {artist} if only the artist matches.",
+        "endless": "You have 6 tries. There's no limit: when one song ends, the next begins.",
+        "deck": "Songs come from a shuffled deck, so none repeats until the whole list is done. Every song you guess joins your collection. The goal: know them all.",
+        "silence": "Silence at the start of songs is skipped, so the clock starts with the first sound.",
+        "shortcuts": "Shortcuts: {space} play/stop, {enter} next song, {arrows} move through the list.",
+        "space": "Space"
+    }
+}

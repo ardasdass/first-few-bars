@@ -1,0 +1,148 @@
+{
+    "meta": {
+        "description": "Şarkıları ilk saniyelerinden tahmin et. Bir sanatçı seç ya da kendi listenle oyna, günlük sınır yok."
+    },
+    "common": {
+        "close": "Kapat",
+        "songs": "{n} şarkı",
+        "cancel": "Vazgeç"
+    },
+    "app": {
+        "loading": "Şarkılar yükleniyor…",
+        "serverError": "Sunucuya ulaşılamadı. Backend çalışıyor mu?",
+        "retry": "Tekrar dene",
+        "sourcePlaylist": "Sesler YouTube'daki kayıtlardan, liste senden geliyor.",
+        "sourceCatalog": "Sesler YouTube'un resmi albüm kayıtlarından, liste Deezer kataloğundan geliyor.",
+        "songCount": "{n} şarkı, çift kayıtlar silindi."
+    },
+    "header": {
+        "language": "Dil",
+        "help": "Nasıl oynanır",
+        "collection": "Koleksiyon",
+        "stats": "İstatistikler",
+        "settings": "Ayarlar"
+    },
+    "nav": {
+        "artist": "Sanatçı",
+        "artists": "← Sanatçılar",
+        "playlist": "Kendi listenle oyna →"
+    },
+    "playlist": {
+        "name": "Kendi listem",
+        "title": "Kendi listenle oyna",
+        "intro": "Spotify'daki şarkılarını buraya yapıştır, oyun onlardan sorsun. Hesap açmana gerek yok.",
+        "stepOpen": "Bilgisayardaki Spotify uygulamasında bir çalma listesi ya da Beğenilen Şarkılar'ı aç.",
+        "stepCopy": "Bir şarkıya tıkla, sonra {all} ile hepsini seç ve {copy} ile kopyala.",
+        "stepPaste": "Kopyaladığını aşağıya yapıştır. Herkese açık bir listenin bağlantısı da olur, ama ondan yalnızca ilk 100 şarkı alınır.",
+        "field": "Spotify şarkı bağlantıları",
+        "found": "{n} şarkı bağlantısı bulundu. En fazla 1000 şarkı eklenir.",
+        "linkFound": "Çalma listesi bağlantısı bulundu. İlk 100 şarkı eklenecek.",
+        "invalid": "Burada Spotify şarkı ya da liste bağlantısı yok.",
+        "failed": "Liste eklenemedi. Liste herkese açık mı, sunucu çalışıyor mu?",
+        "submit": "Listeyi ekle",
+        "adding": "Ekleniyor…",
+        "change": "Listeyi değiştir",
+        "privacy": "Listen bu tarayıcıda saklanır. Sunucuya yalnızca şarkı bağlantıları gider.",
+        "pending": "{n} şarkı daha hazırlanıyor. Hazır oldukça oyuna eklenir.",
+        "missing": "{n} şarkı için ses bulunamadı.",
+        "preparing": "İlk şarkılar hazırlanıyor, biraz bekle…"
+    },
+    "progress": {
+        "label": "İlerleme",
+        "known": "Bildiğin şarkılar",
+        "fullPool": "{n} şarkılık havuz",
+        "pool": "Havuz: {n} şarkı",
+        "streak": "Seri {streak} · En iyi {best}"
+    },
+    "player": {
+        "loading": "Şarkı yükleniyor…",
+        "error": "Bu şarkı yüklenemedi.",
+        "lastTry": "Son hak: ilk {n} saniye",
+        "listen": "Şarkının ilk {n} saniyesini dinle",
+        "play": "Çal",
+        "stop": "Durdur",
+        "sourceError": "Ses kaynağına ulaşılamadı.",
+        "another": "Başka şarkıya geç",
+        "preview": "Bu şarkı YouTube'da çalınamadı. Deezer önizlemesi çalıyor, şarkının başından olmayabilir."
+    },
+    "guess": {
+        "placeholder": "Şarkı adını yaz…",
+        "placeholderPlaylist": "Şarkı veya sanatçı yaz…",
+        "search": "Şarkı ara",
+        "clear": "Aramayı temizle",
+        "empty": "Eşleşen şarkı yok",
+        "used": "denendi",
+        "skip": "Atla",
+        "seconds": "(+{n} sn)",
+        "giveUp": "Pes et",
+        "submit": "Tahmin et",
+        "list": "Tahminler",
+        "skipped": "Atlandı"
+    },
+    "hint": {
+        "album": "Aynı albüm",
+        "artist": "Aynı sanatçı"
+    },
+    "result": {
+        "lost": "Bu sefer olmadı",
+        "first": "İlk saniyede bildin!",
+        "won": "{count}. denemede, {seconds} saniyede bildin",
+        "cover": "{album} kapağı",
+        "pause": "Duraklat",
+        "play": "Şarkıyı çal",
+        "share": "Paylaş",
+        "next": "Sonraki şarkı"
+    },
+    "song": {
+        "bsides": "B-yüzleri & tekliler",
+        "bside": "{album} (B-yüzleri)",
+        "ep": "{album} EP",
+        "single": "Tekli",
+        "singleBside": "{album} teklisinin B-yüzü"
+    },
+    "toast": {
+        "alreadyTried": "Bu şarkıyı zaten denedin",
+        "playRejected": "Ses başlatılamadı, tekrar dene",
+        "noClipboard": "Pano kullanılamıyor",
+        "copied": "Sonuç panoya kopyalandı",
+        "copyFailed": "Kopyalanamadı",
+        "needAlbum": "En az bir albüm seçili olmalı",
+        "needArtist": "En az bir sanatçı seçili olmalı",
+        "reset": "İlerleme sıfırlandı"
+    },
+    "collection": {
+        "summary": "{total} şarkının {known} tanesini bildin. Doğru bildiğin her şarkı burada yeşile döner."
+    },
+    "stats": {
+        "played": "Oynanan",
+        "won": "Kazanma",
+        "streak": "Seri",
+        "best": "En iyi seri",
+        "distribution": "Tahmin dağılımı"
+    },
+    "settings": {
+        "whichAlbums": "Hangi albümlerden sorulsun?",
+        "whichArtists": "Hangi sanatçılardan sorulsun?",
+        "selectAll": "Hepsini seç",
+        "studioOnly": "Sadece stüdyo albümleri",
+        "skipKnown": "Bildiğim şarkıları tekrar sorma",
+        "volume": "Ses",
+        "reset": "İlerlemeyi sıfırla",
+        "resetConfirm": "Emin misin? Tekrar bas"
+    },
+    "help": {
+        "intro": "Gizli bir {artist} şarkısının girişini dinle ve adını tahmin et. Ne kadar az saniyede bilirsen o kadar iyi.",
+        "introPlaylist": "{playlist} gizli bir şarkının girişini dinle ve adını tahmin et. Ne kadar az saniyede bilirsen o kadar iyi.",
+        "playlist": "kendi listendeki",
+        "steps": "{second} ile başlarsın. Her yanlış tahmin ya da {skip} daha uzun bir giriş açar: 1, 2, 4, 7, 11, 16 saniye.",
+        "second": "1 saniye",
+        "search": "Arama kutusuna yazdıkça şarkılar listelenir. Listeden seçip {submit} düğmesine bas.",
+        "hintAlbum": "Yanlış tahmin doğru albümdense {album} ipucu görürsün.",
+        "hintArtist": "Yanlış tahmin doğru albümdense {album}, aynı sanatçıdansa {artist} ipucu görürsün.",
+        "endless": "6 hakkın var. Sınır yok: bir şarkı biter, sıradaki başlar.",
+        "deck": "Şarkılar karışık bir destede sırayla gelir; tüm liste bitmeden aynı şarkı tekrar gelmez. Bildiğin her şarkı koleksiyonuna eklenir. Hedef: hepsini bilmek.",
+        "silence": "Şarkıların başındaki sessiz kısımlar atlanır, süre ilk sesle başlar.",
+        "shortcuts": "Kısayollar: {space} çal/durdur, {enter} sonraki şarkı, {arrows} listede gezin.",
+        "space": "Boşluk"
+    }
+}

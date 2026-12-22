@@ -1,0 +1,21 @@
+{
+    "name": "first-few-bars-backend",
+    "version": "1.0.0",
+    "description": "First Few Bars API: song lists, playlist matching and audio previews.",
+    "private": true,
+    "type": "module",
+    "scripts": {
+        "dev": "node --watch src/server.ts",
+        "start": "node src/server.ts",
+        "songs": "node scripts/build-songs.ts",
+        "starts": "uv run --no-project --with yt-dlp --with av --with numpy scripts/measure-starts.py",
+        "typecheck": "tsc -p tsconfig.json"
+    },
+    "engines": {
+        "node": ">=24.15"
+    },
+    "devDependencies": {
+        "@types/node": "^26.6.12",
+        "typescript": "^7.1.2"
+    }
+}
